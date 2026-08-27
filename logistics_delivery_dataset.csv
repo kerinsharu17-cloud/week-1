@@ -1,0 +1,101 @@
+Order_ID,Origin,Destination,Vehicle_Type,Distance_km,Delivery_Time_hr,Transportation_Cost,Vehicle_Capacity_kg,Load_Weight_kg,Delivery_Status,Delay_Hours
+ORD001,Coimbatore,Coimbatore,Truck,211,2.1,4879,1000,1000,On Time,0.0
+ORD002,Madurai,Chennai,Truck,68,24.9,2371,5000,4685,On Time,0.0
+ORD003,Hyderabad,Coimbatore,Truck,36,11.4,5873,1000,455,On Time,0.0
+ORD004,Madurai,Bengaluru,Mini Truck,191,4.7,5904,1000,1000,On Time,0.0
+ORD005,Madurai,Chennai,Mini Truck,239,16.1,2943,5000,2144,On Time,0.0
+ORD006,Bengaluru,Madurai,Van,177,23.3,10679,5000,209,On Time,0.0
+ORD007,Hyderabad,Hyderabad,Van,496,7.3,7606,5000,3071,On Time,0.0
+ORD008,Hyderabad,Coimbatore,Mini Truck,65,19.1,8157,500,500,On Time,0.0
+ORD009,Hyderabad,Hyderabad,Truck,392,3.5,4240,2000,1215,On Time,0.0
+ORD010,Madurai,Hyderabad,Van,25,2.5,4566,500,500,On Time,0.0
+ORD011,Coimbatore,Chennai,Mini Truck,118,16.4,6444,2000,2000,On Time,0.0
+ORD012,Hyderabad,Hyderabad,Mini Truck,399,16.7,11318,500,500,On Time,0.0
+ORD013,Madurai,Madurai,Mini Truck,252,19.5,3714,2000,2000,On Time,0.0
+ORD014,Bengaluru,Hyderabad,Truck,56,22.1,5768,500,423,On Time,0.0
+ORD015,Coimbatore,Chennai,Mini Truck,299,29.3,6717,5000,4358,On Time,0.0
+ORD016,Bengaluru,Madurai,Mini Truck,368,16.0,9587,1000,1000,On Time,0.0
+ORD017,Coimbatore,Bengaluru,Mini Truck,321,10.4,1528,500,500,Delayed,7.6
+ORD018,Madurai,Hyderabad,Mini Truck,200,24.1,2165,2000,2000,On Time,0.0
+ORD019,Chennai,Chennai,Van,114,8.9,5292,5000,1833,On Time,0.0
+ORD020,Coimbatore,Bengaluru,Van,118,13.7,1498,500,500,Delayed,4.8
+ORD021,Bengaluru,Bengaluru,Mini Truck,207,3.3,7986,500,500,Delayed,11.2
+ORD022,Madurai,Coimbatore,Truck,500,1.7,1195,5000,584,On Time,0.0
+ORD023,Coimbatore,Madurai,Van,135,28.9,8200,500,500,On Time,0.0
+ORD024,Chennai,Hyderabad,Mini Truck,210,25.2,8882,1000,1000,Delayed,2.4
+ORD025,Chennai,Chennai,Van,272,21.2,4971,500,500,Delayed,9.0
+ORD026,Hyderabad,Coimbatore,Van,488,12.9,5160,1000,1000,On Time,0.0
+ORD027,Hyderabad,Madurai,Truck,435,6.0,3302,1000,1000,On Time,0.0
+ORD028,Bengaluru,Coimbatore,Mini Truck,490,5.5,10811,5000,1868,On Time,0.0
+ORD029,Coimbatore,Madurai,Mini Truck,180,8.3,1517,500,500,On Time,0.0
+ORD030,Coimbatore,Madurai,Truck,275,16.9,3582,5000,3836,On Time,0.0
+ORD031,Hyderabad,Hyderabad,Truck,342,21.7,5746,500,500,On Time,0.0
+ORD032,Coimbatore,Madurai,Mini Truck,147,20.1,6286,500,500,On Time,0.0
+ORD033,Coimbatore,Coimbatore,Mini Truck,37,9.1,9135,2000,2000,Delayed,9.7
+ORD034,Chennai,Madurai,Truck,300,28.7,5780,500,500,On Time,0.0
+ORD035,Hyderabad,Hyderabad,Van,242,22.4,8066,5000,4980,On Time,0.0
+ORD036,Madurai,Hyderabad,Van,73,17.1,5291,1000,916,On Time,0.0
+ORD037,Hyderabad,Coimbatore,Truck,77,18.7,7992,500,500,Delayed,10.0
+ORD038,Madurai,Bengaluru,Van,342,13.2,11930,2000,2000,On Time,0.0
+ORD039,Chennai,Bengaluru,Truck,379,8.2,6388,5000,2023,On Time,0.0
+ORD040,Bengaluru,Madurai,Van,193,11.3,8451,500,500,On Time,0.0
+ORD041,Coimbatore,Chennai,Van,299,23.0,4436,5000,3619,On Time,0.0
+ORD042,Chennai,Madurai,Mini Truck,133,1.4,1967,2000,1774,On Time,0.0
+ORD043,Coimbatore,Coimbatore,Mini Truck,307,4.4,11608,2000,449,On Time,0.0
+ORD044,Bengaluru,Coimbatore,Van,450,2.3,1862,5000,873,On Time,0.0
+ORD045,Bengaluru,Coimbatore,Van,361,2.2,2956,500,500,On Time,0.0
+ORD046,Chennai,Coimbatore,Mini Truck,170,25.8,8660,1000,1000,On Time,0.0
+ORD047,Bengaluru,Coimbatore,Mini Truck,469,21.4,5961,2000,970,On Time,0.0
+ORD048,Madurai,Hyderabad,Mini Truck,146,14.8,6105,500,500,On Time,0.0
+ORD049,Bengaluru,Bengaluru,Truck,174,3.8,11974,500,500,On Time,0.0
+ORD050,Coimbatore,Coimbatore,Van,405,15.3,7341,1000,1000,On Time,0.0
+ORD051,Coimbatore,Chennai,Mini Truck,493,14.7,5529,2000,1277,Delayed,10.9
+ORD052,Coimbatore,Chennai,Van,292,6.0,10148,2000,435,On Time,0.0
+ORD053,Coimbatore,Chennai,Truck,123,13.6,8130,500,500,On Time,0.0
+ORD054,Madurai,Chennai,Truck,436,12.6,6134,500,500,Delayed,11.0
+ORD055,Hyderabad,Hyderabad,Mini Truck,412,18.9,9724,1000,1000,On Time,0.0
+ORD056,Chennai,Chennai,Truck,318,19.4,5130,1000,1000,On Time,0.0
+ORD057,Coimbatore,Coimbatore,Van,265,2.3,8810,2000,2000,On Time,0.0
+ORD058,Bengaluru,Madurai,Mini Truck,195,11.9,7601,5000,3574,On Time,0.0
+ORD059,Coimbatore,Chennai,Van,58,19.1,5646,2000,2000,Delayed,4.7
+ORD060,Bengaluru,Hyderabad,Van,496,15.6,7531,500,500,On Time,0.0
+ORD061,Bengaluru,Hyderabad,Truck,189,25.8,8041,2000,2000,On Time,0.0
+ORD062,Coimbatore,Chennai,Truck,266,20.1,1753,5000,4873,On Time,0.0
+ORD063,Madurai,Madurai,Truck,45,5.7,3339,1000,1000,On Time,0.0
+ORD064,Bengaluru,Chennai,Truck,374,3.0,7856,5000,4730,On Time,0.0
+ORD065,Bengaluru,Hyderabad,Truck,325,19.6,2342,5000,2350,On Time,0.0
+ORD066,Coimbatore,Bengaluru,Mini Truck,428,1.8,6093,5000,1529,On Time,0.0
+ORD067,Bengaluru,Coimbatore,Van,427,18.0,1991,1000,1000,Delayed,4.4
+ORD068,Bengaluru,Hyderabad,Van,32,28.3,7113,5000,2682,On Time,0.0
+ORD069,Coimbatore,Chennai,Van,335,17.7,11985,5000,4742,On Time,0.0
+ORD070,Coimbatore,Coimbatore,Van,410,12.3,7738,5000,2217,On Time,0.0
+ORD071,Chennai,Chennai,Truck,332,19.7,3481,500,500,On Time,0.0
+ORD072,Madurai,Chennai,Van,55,14.3,10209,5000,4544,On Time,0.0
+ORD073,Madurai,Bengaluru,Mini Truck,192,16.8,2340,1000,1000,On Time,0.0
+ORD074,Bengaluru,Coimbatore,Mini Truck,39,28.3,6972,5000,1558,On Time,0.0
+ORD075,Madurai,Coimbatore,Van,340,12.2,6341,5000,4837,On Time,0.0
+ORD076,Bengaluru,Bengaluru,Van,283,28.9,11378,1000,1000,On Time,0.0
+ORD077,Chennai,Hyderabad,Mini Truck,419,27.3,10380,5000,2328,Delayed,10.3
+ORD078,Coimbatore,Chennai,Mini Truck,161,6.7,10848,1000,1000,On Time,0.0
+ORD079,Coimbatore,Madurai,Truck,479,3.0,2165,5000,337,On Time,0.0
+ORD080,Coimbatore,Chennai,Mini Truck,390,3.9,9491,1000,1000,On Time,0.0
+ORD081,Madurai,Chennai,Truck,490,1.5,10672,5000,3032,Delayed,2.6
+ORD082,Chennai,Hyderabad,Truck,162,3.7,9502,5000,3779,On Time,0.0
+ORD083,Madurai,Chennai,Truck,111,20.8,8294,500,500,On Time,0.0
+ORD084,Madurai,Bengaluru,Truck,373,3.1,5112,500,500,Delayed,8.9
+ORD085,Chennai,Bengaluru,Truck,341,10.3,2124,5000,2793,Delayed,8.1
+ORD086,Chennai,Coimbatore,Van,307,25.5,10147,5000,4500,Delayed,8.6
+ORD087,Chennai,Madurai,Mini Truck,234,1.7,10819,2000,2000,On Time,0.0
+ORD088,Chennai,Chennai,Truck,466,24.6,3941,1000,1000,On Time,0.0
+ORD089,Coimbatore,Chennai,Mini Truck,361,9.2,8219,2000,2000,On Time,0.0
+ORD090,Hyderabad,Hyderabad,Mini Truck,70,4.4,4286,500,500,Delayed,3.0
+ORD091,Hyderabad,Bengaluru,Truck,172,21.2,2610,500,500,On Time,0.0
+ORD092,Chennai,Madurai,Van,205,19.2,7388,500,500,On Time,0.0
+ORD093,Hyderabad,Coimbatore,Truck,82,26.4,3723,500,500,On Time,0.0
+ORD094,Hyderabad,Bengaluru,Van,209,22.3,6101,5000,1099,Delayed,6.1
+ORD095,Chennai,Coimbatore,Mini Truck,144,24.3,11206,500,500,On Time,0.0
+ORD096,Hyderabad,Hyderabad,Van,169,9.2,4986,5000,3147,On Time,0.0
+ORD097,Madurai,Hyderabad,Van,333,6.1,9705,5000,1919,On Time,0.0
+ORD098,Bengaluru,Chennai,Van,77,22.8,6777,500,480,On Time,0.0
+ORD099,Bengaluru,Madurai,Mini Truck,361,24.4,5068,500,500,On Time,0.0
+ORD100,Chennai,Coimbatore,Mini Truck,324,29.7,5548,1000,1000,On Time,0.0
